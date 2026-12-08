@@ -1,0 +1,180 @@
+import type { ActivityItem, Doctor, UserProfile } from '../types';
+
+export const DEFAULT_USER: UserProfile = {
+  fullName: 'Pramidu Saumyajith Perera',
+  shortName: 'Pramidu Saumyajith',
+  initials: 'PS',
+  suwaId: 'SL-273741271',
+  nic: '199912345678',
+  phone: '+94 77 452 8910',
+  email: 'pramidu.perera@suwadoc.lk',
+  district: 'Colombo',
+  bloodGroup: 'O+',
+  allergies: 'None reported',
+  language: 'English',
+};
+
+export const SRI_LANKA_DOCTORS: Doctor[] = [
+  {
+    id: 'doc-1',
+    name: 'Dr. Nimal Bandara',
+    title: 'MBBS (Colombo), MD',
+    specialty: 'General Physician',
+    slmcNo: 'SLMC 24819',
+    hospital: 'Asiri Central Hospital',
+    city: 'Colombo 10',
+    languages: ['English', 'සිංහල'],
+    availableNow: true,
+    rating: 4.9,
+    feeLkr: 2500,
+    initials: 'NB',
+  },
+  {
+    id: 'doc-2',
+    name: 'Dr. Dilani Fernando',
+    title: 'MBBS, MD (Dermatology)',
+    specialty: 'Consultant Dermatologist',
+    slmcNo: 'SLMC 29104',
+    hospital: 'Lanka Hospitals',
+    city: 'Colombo 05',
+    languages: ['English', 'සිංහල'],
+    availableNow: true,
+    rating: 4.9,
+    feeLkr: 3500,
+    initials: 'DF',
+  },
+  {
+    id: 'doc-3',
+    name: 'Dr. Kasun Jayawardena',
+    title: 'MBBS (Peradeniya), DCH',
+    specialty: 'Consultant Pediatrician',
+    slmcNo: 'SLMC 31042',
+    hospital: 'Ninewells Hospital',
+    city: 'Colombo 05',
+    languages: ['English', 'සිංහල'],
+    availableNow: true,
+    rating: 4.8,
+    feeLkr: 3000,
+    initials: 'KJ',
+  },
+  {
+    id: 'doc-4',
+    name: 'Dr. Anitha Selvarajah',
+    title: 'MBBS (Jaffna), MRCP (UK)',
+    specialty: 'Internal Medicine Specialist',
+    slmcNo: 'SLMC 27650',
+    hospital: 'Nawaloka Hospital',
+    city: 'Colombo 02',
+    languages: ['English', 'தமிழ்', 'සිංහල'],
+    availableNow: true,
+    rating: 4.9,
+    feeLkr: 3200,
+    initials: 'AS',
+  },
+  {
+    id: 'doc-5',
+    name: 'Dr. Chaminda Wijesinghe',
+    title: 'MBBS, MS (Ortho)',
+    specialty: 'General & Family Physician',
+    slmcNo: 'SLMC 26311',
+    hospital: 'Suwasewana Hospital',
+    city: 'Kandy',
+    languages: ['English', 'සිංහල'],
+    availableNow: true,
+    rating: 4.7,
+    feeLkr: 2200,
+    initials: 'CW',
+  },
+];
+
+export const MEDICAL_CONCERNS = [
+  { id: 'acne', label: 'Acne', icon: '🔵' },
+  { id: 'allergies', label: 'Allergies / hay fever', icon: '🌿' },
+  { id: 'asthma', label: 'Asthma', icon: '🫁' },
+  { id: 'atopic-dermatitis', label: 'Atopic Dermatitis / Eczema', icon: '🧴' },
+  { id: 'back-pain', label: 'Back pain / neck pain', icon: '🦴' },
+  { id: 'bladder-infection', label: 'Bladder infection (UTI)', icon: '💧' },
+  { id: 'dengue-chikungunya', label: 'Fever / Dengue / Chikungunya check', icon: '🌡️' },
+  { id: 'cold-flu', label: 'Cold / Flu / Viral fever', icon: '🤧' },
+  { id: 'skin-abnormalities', label: 'Skin abnormalities / Rashes', icon: '🩺' },
+  { id: 'stomach-gastritis', label: 'Gastritis / Stomach pain', icon: '💊' },
+  { id: 'migraine', label: 'Migraine / Headache', icon: '🧠' },
+  { id: 'sick-note', label: 'Medical Certificate / Sick Leave', icon: '📄' },
+];
+
+export const FREQUENT_SYMPTOMS = [
+  'Headache',
+  'Fever',
+  'Cough',
+  'Stomach pain',
+  'Sore throat',
+  'Back pain',
+  'Feeling sick or queasy',
+  'Dizzy',
+  'Joint or body aches',
+  'Skin rash',
+  'Shortness of breath',
+  'Fatigue',
+];
+
+export const RISK_FACTORS = [
+  'Recent physical injury',
+  'History of allergy in myself or my family',
+  'Overweight and obesity',
+  'Smoked cigarettes in a lifetime',
+  'Diabetes or High Blood Pressure',
+];
+
+export const SRI_LANKA_HOSPITALS = [
+  { name: 'Asiri Central Hospital', city: 'Colombo 10' },
+  { name: 'Lanka Hospitals', city: 'Colombo 05' },
+  { name: 'Nawaloka Hospital', city: 'Colombo 02' },
+  { name: 'Durdans Hospital', city: 'Colombo 03' },
+  { name: 'Ninewells Hospital', city: 'Colombo 05' },
+  { name: 'Suwasewana Hospital', city: 'Kandy' },
+  { name: 'Ruhunu Hospital', city: 'Galle' },
+  { name: 'Northern Central Hospital', city: 'Jaffna' },
+];
+
+export const INITIAL_ACTIVITIES: ActivityItem[] = [
+  {
+    id: 'act-1',
+    monthLabel: 'November 2026',
+    date: '12.11.2026',
+    type: 'Medical Video Consultation',
+    title: 'Skin abnormalities',
+    doctorName: 'Dr. Dilani Fernando — Dermatologist, Colombo',
+    doctorSpecialty: 'Consultant Dermatologist (SLMC 29104)',
+    patientName: 'Pramidu Saumyajith Perera',
+    statusLabel: 'Documents ready',
+    allowSupportAccess: false,
+    securedInSuwaSafe: false,
+    doctorId: 'doc-2',
+    documents: [
+      {
+        id: 'doc-rx-1',
+        type: 'prescription',
+        title: 'Digital Prescription (e-Rx)',
+        date: '12.11.2026',
+        content:
+          'SUWADOC LK — DIGITAL PRESCRIPTION\nSLMC Reg: 29104 | Dr. Dilani Fernando\nPatient: Pramidu Saumyajith Perera (NIC: 199912345678)\nDate: 12.11.2026\n\nRx:\n1. Hydrocortisone 1% Cream — Apply thinly to affected area twice daily for 7 days.\n2. Cetirizine 10mg — 1 tablet at night for 5 days.\n\nValid at all SPC Rajya Osusala & registered pharmacies across Sri Lanka.',
+      },
+      {
+        id: 'doc-rx-2',
+        type: 'prescription',
+        title: 'Pharmacy Dispensing Copy',
+        date: '12.11.2026',
+        content:
+          'DISPENSING COPY — SUWADOC LK\nCode: SL-RX-884192\nMedication: Cetirizine 10mg (5 tabs), Hydrocortisone 1% (15g tube)\nStatus: Ready for pickup or delivery via Healthguard / Osusala.',
+      },
+      {
+        id: 'doc-letter-1',
+        type: 'doctors-letter',
+        title: "Doctor's Letter",
+        date: '12.11.2026',
+        content:
+          'MEDICAL CONSULTATION SUMMARY\nDate: 12.11.2026\nPhysician: Dr. Dilani Fernando (MBBS, MD Dermatology)\n\nFindings: Mild contact dermatitis on forearm. No signs of secondary infection.\nRecommendation: Avoid harsh soaps, apply prescribed topical cream, and schedule a follow-up in 10 days if symptoms persist.',
+      },
+    ],
+  },
+];
